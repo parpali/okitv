@@ -1,3 +1,0 @@
-{
-  "https://m.prectv55.lol": "ConnectionError: HTTPSConnectionPool(host='m.prectv55.lol', port=443): Max retries exceeded with url: /api/channel/by/filtres/tv/0/0/0/created/4F5A9C3D9A86FA54EACEDDD635185/c3c5bd17-e37b-4b94-a944-8a3688a30452/ (Caused by NameResolutionError(\"HTTPSConnection(host='m.prectv55.lol', port=443): Failed to resolve 'm.prectv55.lol' ([Errno 8] nodename nor servname provided, or not known)\"))"
-}

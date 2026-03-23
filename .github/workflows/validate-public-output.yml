@@ -1,0 +1,28 @@
+name: Validate Public Output
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      - master
+
+jobs:
+  validate-output:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Ensure output directory exists
+        run: test -d output
+
+      - name: Show output files
+        run: ls -la output
+
+      - name: Check playlist presence
+        run: |
+          if [ ! -f output/okitv_playlist.m3u ]; then
+            echo "output/okitv_playlist.m3u not found"
+            exit 1
+          fi
